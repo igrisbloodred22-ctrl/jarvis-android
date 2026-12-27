@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.jarvis.family.DomainLogicTest" tests="7" skipped="0" failures="0" errors="0" timestamp="2026-12-27T12:36:10" hostname="SAJS" time="0.037">
+  <properties/>
+  <testcase name="wakeWordDetectorDetectsExplicitSwitch" classname="com.jarvis.family.DomainLogicTest" time="0.001"/>
+  <testcase name="wakeWordDetectorSupportsCustomWakePhrases" classname="com.jarvis.family.DomainLogicTest" time="0.005"/>
+  <testcase name="voiceGenderHeuristicIsDocumentedAndDeterministic" classname="com.jarvis.family.DomainLogicTest" time="0.002"/>
+  <testcase name="safeCalculatorEvaluatesArithmeticSafely" classname="com.jarvis.family.DomainLogicTest" time="0.004"/>
+  <testcase name="advancedLocalAnalysisUsesVerifiedDeterministicData" classname="com.jarvis.family.DomainLogicTest" time="0.008"/>
+  <testcase name="wakeWordDetectorRoutesBothAssistants" classname="com.jarvis.family.DomainLogicTest" time="0.001"/>
+  <testcase name="acousticFeaturesAreInformationalOnly" classname="com.jarvis.family.DomainLogicTest" time="0.016"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

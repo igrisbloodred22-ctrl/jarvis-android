@@ -1,0 +1,66 @@
+name: Build & Test JARVIS APK
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - name: Checkout source
+        uses: actions/checkout@v4
+
+      - name: Set up Java 17
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+
+      - name: Set up Gradle 8.9 with caching
+        uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: '8.9'
+          cache-read-only: ${{ github.event_name == 'pull_request' }}
+
+      - name: Accept Android SDK licenses
+        run: yes | $ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager --licenses > /dev/null || true
+
+      - name: Run JVM unit tests, compile instrumentation tests and build debug APK
+        run: gradle --no-daemon --stacktrace testDebugUnitTest assembleDebugAndroidTest assembleDebug
+
+      - name: Upload debug APK
+        uses: actions/upload-artifact@v4
+        with:
+          name: jarvis-family-debug-apk
+          path: app/build/outputs/apk/debug/app-debug.apk
+          if-no-files-found: error
+          retention-days: 14
+
+      - name: Upload test reports
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: jarvis-family-test-reports
+          path: |
+            app/build/reports/tests/testDebugUnitTest/
+            app/build/test-results/testDebugUnitTest/
+          if-no-files-found: warn
+          retention-days: 14
+
+      - name: Print failure diagnostics
+        if: failure()
+        run: |
+          echo "=== Failed test XML reports ==="
+          find app/build/test-results -name '*.xml' -type f -print -exec grep -n -E '<failure|<error' {} \; || true
+          echo "=== Gradle daemon log tail ==="
+          find ~/.gradle/daemon -name 'daemon-*.out.log' -type f -printf '%T@ %p\n' | sort -n | tail -n 1 | cut -d' ' -f2- | xargs -r tail -n 200 || true
+          echo "=== Android lint / build output tree ==="
+          find app/build/outputs -maxdepth 4 -type f || true

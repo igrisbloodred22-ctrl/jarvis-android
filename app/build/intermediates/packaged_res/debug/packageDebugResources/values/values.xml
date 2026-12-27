@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="jarvis_bg">#040A18</color>
+    <color name="jarvis_cyan">#00E5FF</color>
+    <string name="app_name">JARVIS</string>
+    <string name="channel_music">JARVIS Music</string>
+    <string name="channel_music_desc">Media playback controls</string>
+    <string name="channel_reminders">JARVIS Reminders</string>
+    <string name="channel_reminders_desc">Notifications for reminders you scheduled locally</string>
+    <string name="channel_voice">JARVIS Voice Service</string>
+    <string name="channel_voice_desc">Persistent notification shown only while background listening is active</string>
+    <style name="Theme.Jarvis" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/jarvis_bg</item>
+        <item name="android:statusBarColor">@color/jarvis_bg</item>
+        <item name="android:navigationBarColor">@color/jarvis_bg</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:colorAccent">@color/jarvis_cyan</item>
+    </style>
+</resources>

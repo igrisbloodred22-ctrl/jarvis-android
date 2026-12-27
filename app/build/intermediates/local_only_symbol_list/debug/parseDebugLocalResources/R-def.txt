@@ -1,0 +1,20 @@
+R_DEF: Internal format may change without notice
+local
+color jarvis_bg
+color jarvis_cyan
+drawable ic_launcher_background
+drawable ic_launcher_foreground
+drawable ic_music_placeholder
+drawable ic_notification
+mipmap ic_launcher
+mipmap ic_launcher_round
+string app_name
+string channel_music
+string channel_music_desc
+string channel_reminders
+string channel_reminders_desc
+string channel_voice
+string channel_voice_desc
+style Theme.Jarvis
+xml backup_rules
+xml data_extraction_rules

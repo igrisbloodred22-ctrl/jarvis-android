@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.jarvis.family.CommandRouterTest" tests="11" skipped="0" failures="0" errors="0" timestamp="2026-12-27T12:36:10" hostname="SAJS" time="0.027">
+  <properties/>
+  <testcase name="ownerIsAllowedAllEnabledCommands" classname="com.jarvis.family.CommandRouterTest" time="0.008"/>
+  <testcase name="ownerOnlyRulesAlwaysDeniedForNonOwner" classname="com.jarvis.family.CommandRouterTest" time="0.001"/>
+  <testcase name="disabledProfileIsBlocked" classname="com.jarvis.family.CommandRouterTest" time="0.0"/>
+  <testcase name="confirmationKindsAreAssigned" classname="com.jarvis.family.CommandRouterTest" time="0.002"/>
+  <testcase name="allDefaultRulesHaveKnownPermissions" classname="com.jarvis.family.CommandRouterTest" time="0.001"/>
+  <testcase name="disabledRuleIsBlockedEvenForOwner" classname="com.jarvis.family.CommandRouterTest" time="0.0"/>
+  <testcase name="deniesAddressedCommandWhenProfileNotPermitted" classname="com.jarvis.family.CommandRouterTest" time="0.008"/>
+  <testcase name="explicitSwitchCommandChangesAssistant" classname="com.jarvis.family.CommandRouterTest" time="0.002"/>
+  <testcase name="routesAddressedCommandToOtherAssistantWithSamePermissions" classname="com.jarvis.family.CommandRouterTest" time="0.001"/>
+  <testcase name="nonOwnerDeniedByDefaultExceptAllowedProfileIds" classname="com.jarvis.family.CommandRouterTest" time="0.001"/>
+  <testcase name="unknownSpeakerPoliciesAreEnforced" classname="com.jarvis.family.CommandRouterTest" time="0.002"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

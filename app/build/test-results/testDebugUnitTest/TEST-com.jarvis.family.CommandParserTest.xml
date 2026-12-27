@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.jarvis.family.CommandParserTest" tests="5" skipped="0" failures="0" errors="0" timestamp="2026-12-27T12:36:10" hostname="SAJS" time="0.079">
+  <properties/>
+  <testcase name="ignoresDisabledRules" classname="com.jarvis.family.CommandParserTest" time="0.052"/>
+  <testcase name="returnsNullForUnknownCommand" classname="com.jarvis.family.CommandParserTest" time="0.005"/>
+  <testcase name="longestTriggerPhraseWins" classname="com.jarvis.family.CommandParserTest" time="0.012"/>
+  <testcase name="matchesNormalizedSpeech" classname="com.jarvis.family.CommandParserTest" time="0.002"/>
+  <testcase name="extractsCallTargetAndSongQuery" classname="com.jarvis.family.CommandParserTest" time="0.008"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

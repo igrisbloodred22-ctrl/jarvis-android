@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.jarvis.family.TimeParserTest" tests="8" skipped="0" failures="0" errors="0" timestamp="2026-12-27T12:36:10" hostname="SAJS" time="0.04">
+  <properties/>
+  <testcase name="parsesNoonAndTomorrowMorning" classname="com.jarvis.family.TimeParserTest" time="0.017"/>
+  <testcase name="parsesRelativeMinutesAndHours" classname="com.jarvis.family.TimeParserTest" time="0.001"/>
+  <testcase name="parsesWeekday" classname="com.jarvis.family.TimeParserTest" time="0.013"/>
+  <testcase name="extractsReminderTitle" classname="com.jarvis.family.TimeParserTest" time="0.001"/>
+  <testcase name="formatsDateAndRelative" classname="com.jarvis.family.TimeParserTest" time="0.006"/>
+  <testcase name="rollsPastTimeForwardToNextDay" classname="com.jarvis.family.TimeParserTest" time="0.001"/>
+  <testcase name="parsesNumberWords" classname="com.jarvis.family.TimeParserTest" time="0.0"/>
+  <testcase name="parsesExplicitClockTimeWithMeridiem" classname="com.jarvis.family.TimeParserTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
